@@ -36,6 +36,17 @@ yarn-error.log*
 # vercel
 .vercel
 
+# claude/ai assistant files
+CLAUDE.md
+.claude/
+claudedocs/
+
+# playwright/mcp screenshots
+page-*.png
+page-*.jpeg
+playwright-report/
+test-results/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
